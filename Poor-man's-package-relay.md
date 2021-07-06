@@ -1,6 +1,7 @@
 ATMP returns:
   - `TX_LOW_FEE` if fee is below the mempool min fee / min relay fee / mempool full.
   - `TX_MISSING_INPUTS` -> return set of missing parents
+
 In net_processing:
   - If ATMP returns `TX_LOW_FEE`
     - check orphanage for children and resubmit with the most valuable child
