@@ -15,3 +15,5 @@
    See https://github.com/bitcoin/bitcoin/pull/17562 and https://github.com/bitcoin/bitcoin/pull/18685
 
 1. **consensus: Don't add spent coins to the cache** ([branch](https://github.com/jnewbery/bitcoin/tree/2020-04-not-spent-and-fresh), [PR](https://github.com/bitcoin/bitcoin/pull/18746))
+
+1. **Make a generic templated GenericSaltedSipHasher** ([branch](https://github.com/jnewbery/bitcoin/tree/2021-01-generic-hasher))
