@@ -30,3 +30,9 @@ See https://github.com/bitcoin/bitcoin/pull/17562 and https://github.com/bitcoin
 #### Make a generic templated GenericSaltedSipHasher
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/2021-01-generic-hasher)
+
+#### Rename `PoissonNextSend()`
+
+Rename, move and comment `PoissonNextSend()` and `PoissonNextSendInbound()`.
+
+- [branch](https://github.com/jnewbery/bitcoin/tree/2021-12-rename-poisson)
