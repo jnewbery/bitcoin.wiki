@@ -36,3 +36,11 @@ See https://github.com/bitcoin/bitcoin/pull/17562 and https://github.com/bitcoin
 Rename, move and comment `PoissonNextSend()` and `PoissonNextSendInbound()`.
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/2021-12-rename-poisson)
+
+#### Make `AddrInfo::GetTriedBucket()`, `AddrInfo::GetNewBucket()` and `AddrInfo::GetBucketPosition()` members of `AddrManImpl()`
+
+Currently, we call `AddrInfo::GetTriedBucket()|GetNewBucket()|GetBucketPosition()` and pass in addrman's key and asmap. Instead, those functions should be members of `AddrManImpl`, and take a `const AddrInfo&` as a parameter. We could also make `GetTriedBucket()` and `GetNewBucket()` return a `std::pair` of `(bucket, position)`, since both pieces of data are always required.
+
+Requires quite a lot of updates to the tests.
+
+- [commit](https://github.com/jnewbery/bitcoin/commit/7d02625de082d539956e1689d73410a1deedea90) (requires significant rebase since it was implemented before addrman used a pimpl)
