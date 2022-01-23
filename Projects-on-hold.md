@@ -42,3 +42,9 @@ Requires quite a lot of updates to the tests.
 #### Remove the cached local start height from net processing
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/2020-06-my-starting-height)
+
+#### Rename uint256 to b256
+
+uint256 isn't really an int, it's a binary blob. Rename it to `b256` to make that more obvious. Then rename `arith_uint256` to `uint256`.
+
+See https://github.com/bitcoin/bitcoin/blob/6d859cbd794a36ed1c0c72324a4ec54d029b3d3b/src/uint256.h#L120-L122.
