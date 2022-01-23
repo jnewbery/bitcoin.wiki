@@ -38,3 +38,7 @@ Currently, we call `AddrInfo::GetTriedBucket()|GetNewBucket()|GetBucketPosition(
 Requires quite a lot of updates to the tests.
 
 - [commit](https://github.com/jnewbery/bitcoin/commit/7d02625de082d539956e1689d73410a1deedea90) (requires significant rebase since it was implemented before addrman used a pimpl)
+
+#### Remove the cached local start height from net processing
+
+- [branch](https://github.com/jnewbery/bitcoin/tree/2020-06-my-starting-height)
