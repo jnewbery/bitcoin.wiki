@@ -52,3 +52,9 @@ See https://github.com/bitcoin/bitcoin/blob/6d859cbd794a36ed1c0c72324a4ec54d029b
 #### Remove `std::atomic<bool>& interrupt` arg from ProcessMessages
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/2020-12-peerman-interrupt)
+
+#### Only disconnect nodes through a public Disconnect() method on CNode
+
+Also make fDisconnect private. This ensures that disconnections are always logged.
+
+- [branch](https://github.com/jnewbery/bitcoin/tree/2020-12-log-disconnect)
