@@ -58,3 +58,15 @@ See https://github.com/bitcoin/bitcoin/blob/6d859cbd794a36ed1c0c72324a4ec54d029b
 Also make fDisconnect private. This ensures that disconnections are always logged.
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/2020-12-log-disconnect)
+
+#### Tidy up the NetEventsInterface public methods
+
+- [branch](https://github.com/jnewbery/bitcoin/tree/202202_netevents)
+
+#### Improve txorphanage tests and move into their own translation unit
+
+- [branch](https://github.com/jnewbery/bitcoin/tree/202202_orphanage_tests)
+
+#### Add unit tests for PeerManagerImpl
+
+- [branch](https://github.com/jnewbery/bitcoin/tree/202202_virtualize_connman)
