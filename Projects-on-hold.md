@@ -63,7 +63,7 @@ Also make fDisconnect private. This ensures that disconnections are always logge
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/202202_netevents)
 
-#### Improve txorphanage tests and move into their own translation unit
+#### Improve txorphanage tests
 
 - [branch](https://github.com/jnewbery/bitcoin/tree/202202_orphanage_tests)
 
